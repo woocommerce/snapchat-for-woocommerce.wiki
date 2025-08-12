@@ -61,11 +61,8 @@ Verify that the Snapchat for WooCommerce plugin cannot be activated if WooCommer
 * The card includes a **button** to begin plugin setup 
 * Clicking the button should redirect to the Snapchat for WooCommerce plugin onboarding/setup page screen.
 
-<img width="1719" height="556" alt="Screenshot 2025-08-12 at 6 04 14 PM" src="https://github.com/user-attachments/assets/a40859aa-7d57-4588-bd4e-3cd6da9526f5" />
 
+<img width="958" height="347" alt="Screenshot 2025-08-12 at 6 06 51 PM" src="https://github.com/user-attachments/assets/821fa7f8-a612-4d14-8664-cbe4c2623015" />
 
------
-
-
-
+----
 
