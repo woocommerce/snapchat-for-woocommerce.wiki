@@ -155,7 +155,7 @@ A new menu item labelled **“Snapchat”** appears under **WooCommerce > Market
 ---
 
 
-## Option “Or, connect to a different Snapchat account” should disconnect the current account and allow connecting a new one.
+### Option “Or, connect to a different Snapchat account” should disconnect the current account and allow connecting a new one.
 
 **Preconditions:**
 
