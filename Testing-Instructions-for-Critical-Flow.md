@@ -343,11 +343,75 @@ A new menu item labelled **“Snapchat”** appears under **WooCommerce > Market
 
 * The **recurring Catalog CSV job** should be re-added with **once daily** frequency after activation, **only if** onboarding has already been completed.
 
+
+
+---
+
+#### **Case-5: Verify Snackbar Notice when no products exist and Generate CSV is pressed**
+
+**Test Steps:**
+
+1. Ensure there are **no published products** on the WooCommerce site.
+2. Go to the **Snapchat for WooCommerce settings** page.
+3. Locate and click the **Generate CSV** button.
+
+**Expected Result:**
+
+* A **Snackbar notice** should appear at the bottom of the screen (as shown in the reference image).
+* The notice should clearly inform the user that there are **no products available** for CSV generation.
+* No CSV generation process should start.
+
+<img width="1419" height="891" alt="Screenshot 2025-08-13 at 4 09 36 PM" src="https://github.com/user-attachments/assets/41267089-177e-40b6-91e1-0a68b456358d" />
+
+
 ---
 
 
+#### **Case-6: Generate CSV when products are available**
+
+**Test Steps:**
+
+1.  Ensure there is **at least one published product** in the WooCommerce store.
+    
+2.  Go to the **Snapchat for WooCommerce settings** page.
+    
+3.  Click the **Generate CSV** button.
+    
+
+**Expected Result:**
+
+-   A message appears: **"We’re generating your CSV file… This may take a few seconds."**
+    
+-   The CSV generation process should start immediately.
+    
+-   No error or warning messages should be displayed.
+    
+-   Once completed, it should show a message like "Last exported on _Date_ & _Time_."
 
 
+-----
+
+#### **Case-7: Verify Product Catalogue sync in Snapchat Business Manager**
+
+**Test Steps:**
+
+1.  Log in to [Snapchat Business Manager](https://business.snapchat.com/) with the connected account.
+    
+2.  Navigate to **Catalogues** under the **Assets** section.
+    
+3.  Check the Catalogue name matches with store name.
+
+
+
+**Expected Result:**
+
+-   The product catalog should be visible and accessible in 'Your catalogues' list with ID, Status and owner.
+    
+
+
+<img width="1166" height="476" alt="Screenshot 2025-08-13 at 4 38 08 PM" src="https://github.com/user-attachments/assets/3ec98056-f844-456f-aab1-532cb54bf83a" />
+
+<img width="1108" height="799" alt="Screenshot 2025-08-13 at 4 42 30 PM" src="https://github.com/user-attachments/assets/f2968a84-3f79-4846-bbd4-f8b184751ab8" />
 
 
 
