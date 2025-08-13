@@ -418,7 +418,7 @@ A new menu item labelled **“Snapchat”** appears under **WooCommerce > Market
 ---
 
 
-### **Verify Conversion Tracking for PURCHASE Event**
+### Verify Conversion Tracking for PURCHASE Event
 
 **Test Steps:**
 
@@ -459,7 +459,8 @@ A new menu item labelled **“Snapchat”** appears under **WooCommerce > Market
         -   **value**
             
         -   **contents** (with **id**, **quantity**, **item_price**)
-            
+    
+<img width="1469" height="755" alt="Screenshot 2025-08-13 at 6 30 32 PM" src="https://github.com/user-attachments/assets/9cccb53e-9c9f-4a85-a133-247811190148" />        
 
 **Expected Result:**
 
@@ -472,7 +473,7 @@ A new menu item labelled **“Snapchat”** appears under **WooCommerce > Market
 ----------
 
 
-###  Verify Conversion Tracking for ADD_CART Event**
+###  Verify Conversion Tracking for ADD_CART Event
 
 **Test Steps:**
 
@@ -515,8 +516,6 @@ A new menu item labelled **“Snapchat”** appears under **WooCommerce > Market
         -   **contents** (with **id** and **quantity**)
             
 
-----------
-
 **Expected Result:**
 
 -   The **`snapchat_for_woocommerce_send_conversion_event`** hook should be present in Action Scheduler logs for the recent Add to Cart action.
@@ -525,5 +524,28 @@ A new menu item labelled **“Snapchat”** appears under **WooCommerce > Market
     
 -   All listed parameters must be present and populated with correct values.
     
+
+---
+
+
+### Conversion events not sent when Conversion Tracking is disabled. 
+
+<img width="1143" height="201" alt="Screenshot 2025-08-13 at 6 29 22 PM" src="https://github.com/user-attachments/assets/57d77571-d670-4c58-8cab-f5c1864f382f" />
+
+
+
+
+
+**Test Steps:**
+
+1. **Disable Conversion Tracking** in Snapchat for WooCommerce plugin settings.
+
+
+
+**Expected Result:**
+
+* No scheduled action with the `snapchat_for_woocommerce_send_conversion_event` hook should exist for the order.
+
+
 
 
