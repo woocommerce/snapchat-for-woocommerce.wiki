@@ -418,5 +418,112 @@ A new menu item labelled **“Snapchat”** appears under **WooCommerce > Market
 ---
 
 
+### **Verify Conversion Tracking for PURCHASE Event**
+
+**Test Steps:**
+
+1.  **Conversion Tracking** setting is enabled in the plugin.
+2.  Ensure a test customer account is available.
+3.  Add a product to the cart and complete the checkout process to place an order.
+    
+4.  In WordPress Admin, go to **WooCommerce → Status → Scheduled Actions**.
+    
+5.  Search for the hook name: **`snapchat_for_woocommerce_send_conversion_event`**.
+    
+6.  Locate the action associated with the recent purchase.
+    
+7.  Inspect the event payload for the following parameters:
+    
+    -   **event_id**
+        
+    -   **event_name**
+        
+    -   **event_time**
+        
+    -   **action_source**
+        
+    -   **event_source_url**
+        
+    -   **user_data**
+        
+        -   **client_ip_address**
+            
+        -   **client_user_agent**
+            
+        -   **sc_cookie1**
+            
+    -   **custom_data**
+        
+        -   **currency**
+            
+        -   **value**
+            
+        -   **contents** (with **id**, **quantity**, **item_price**)
+            
+
+**Expected Result:**
+
+-   The **`snapchat_for_woocommerce_send_conversion_event`** hook should be present in Action Scheduler logs for the recent purchase.
+    
+-   The **event_name** should be **`PURCHASE`**.
+    
+-   All listed parameters must be present and populated with valid values.
+    
+----------
+
+
+###  Verify Conversion Tracking for ADD_CART Event**
+
+**Test Steps:**
+
+1.  Open the WooCommerce store frontend in a browser.
+    
+2.  Visit a single product page.
+    
+3.  Click the **Add to Cart** button for the product.
+    
+4.  In WordPress Admin, go to **WooCommerce → Status → Scheduled Actions**.
+    
+5.  Search for the hook name: **`snapchat_for_woocommerce_send_conversion_event`**.
+    
+6.  Locate the action triggered for the recent **Add to Cart** action.
+    
+7.  Inspect the event payload for the following parameters:
+    
+    -   **event_id**
+        
+    -   **event_name** (should be `ADD_CART`)
+        
+    -   **event_time**
+        
+    -   **action_source**
+        
+    -   **event_source_url**
+        
+    -   **user_data**
+        
+        -   **client_ip_address**
+            
+        -   **client_user_agent**
+            
+        -   **sc_cookie1**
+            
+        -   **sc_click_id**
+            
+    -   **custom_data**
+        
+        -   **contents** (with **id** and **quantity**)
+            
+
+----------
+
+**Expected Result:**
+
+-   The **`snapchat_for_woocommerce_send_conversion_event`** hook should be present in Action Scheduler logs for the recent Add to Cart action.
+    
+-   The **event_name** should be **`ADD_CART`**.
+    
+-   All listed parameters must be present and populated with correct values.
+    
 
 
