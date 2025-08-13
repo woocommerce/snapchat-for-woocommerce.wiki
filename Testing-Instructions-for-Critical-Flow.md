@@ -231,6 +231,124 @@ A new menu item labelled **“Snapchat”** appears under **WooCommerce > Market
 
 
 
+### Snapchat Catalog Item checkbox behaviour on Product Create and Edit screens
+
+
+#### **Checkbox should be checked by default when creating a new product**
+
+**Steps to Test:**
+
+1. Go to **WordPress Admin → Products → Add New**.
+2. Scroll to the **Product data > Snapchat**  section.
+3. Observe the default state of the checkbox.
+
+**Expected Result:**
+
+* The Snapchat **Catalog Item** checkbox is **visible**.
+* The checkbox is **checked by default**.
+
+---
+
+#### **Checkbox should be hidden when Snapchat plugin is disabled**
+
+**Steps to Test:**
+
+1. Go to **Plugins** in WordPress Admin.
+2. **Deactivate** the **Snapchat for WooCommerce** plugin.
+3. Go to **Products → Add New**.
+4. Also check **Products → Edit** for any existing product.
+
+**Expected Result:**
+
+* The **Snapchat Catalog Item** checkbox is **not visible** on both the **Add New Product** and **Edit Product** screens.
+
+---
+
+#### **Merchant can uncheck the checkbox from Edit Product screen**
+
+**Steps to Test:**
+
+1. With Snapchat plugin active, create a new product (checkbox should be checked by default).
+2. Save the product.
+3. Go to **Products → Edit** for the same product.
+4. **Uncheck** the **Snapchat Catalog Item** checkbox.
+5. Save/Update the product.
+
+
+**Expected Result:**
+
+* The **Snapchat Catalog Item** checkbox remains **unchecked** after saving.
+* No automatic re-check happens unless manually enabled again.
+
+
+---
+
+
+
+
+
+### Verify Catalog CSV generation functionalities. 
+
+#### **Case-1: Trigger CSV export job after onboarding completion**
+
+**Test Steps:**
+
+1. Start the **Snapchat for WooCommerce** onboarding process.
+2. Complete all onboarding steps until redirected to the `settings` page.
+3. Check if the **Catalog CSV export job** is running.
+
+**Expected Result:**
+
+* On reaching the `settings` page, the **Catalog CSV export job** should start immediately.
+
+---
+
+#### **Case-2: Verify recurring job is scheduled after onboarding**
+
+**Test Steps:**
+
+1. Complete onboarding as in Case-1.
+2. Go to **WooCommerce → Status → Scheduled Actions**
+3. Search for the Catalog CSV `snapchat_for_woocommerce_recurring_catalog_export` recurring job.
+
+**Expected Result:**
+
+* A **recurring job** for Catalog CSV export should be scheduled with frequency **once daily**.
+
+---
+
+#### **Case-3: Recurring schedule is removed after plugin deactivation**
+
+**Test Steps:**
+
+1. Ensure onboarding is complete and the recurring job is visible in Action Scheduler.
+2. Deactivate the **Snapchat for WooCommerce** plugin from **Plugins** page.
+3. Check **WooCommerce → Status → Scheduled Actions** again.
+
+**Expected Result:**
+
+* The **recurring Catalog CSV job** `snapchat_for_woocommerce_recurring_catalog_export` should be removed from the schedule.
+
+---
+
+#### **Case-4: Recurring schedule is re-added after plugin reactivation (if onboarding complete)**
+
+**Test Steps:**
+
+1. Complete onboarding and ensure the recurring job is present.
+2. Deactivate and then reactivate the **Snapchat for WooCommerce** plugin.
+3. Check **WooCommerce → Status → Scheduled Actions**.
+
+**Expected Result:**
+
+* The **recurring Catalog CSV job** should be re-added with **once daily** frequency after activation, **only if** onboarding has already been completed.
+
+---
+
+
+
+
+
 
 
 
