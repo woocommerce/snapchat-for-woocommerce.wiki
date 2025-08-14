@@ -1,4 +1,4 @@
-### Quick Intro of Plugin Installation and Setup Flow: 
+### Quick Intro of Plugin Setup Flow: 
 
 
 https://github.com/user-attachments/assets/08040815-a1c8-4ce6-9486-104de40dd5d4
