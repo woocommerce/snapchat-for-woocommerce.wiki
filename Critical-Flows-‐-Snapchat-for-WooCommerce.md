@@ -1,5 +1,10 @@
+### Quick Intro of Plugin Installation Flow: 
 
 
+https://github.com/user-attachments/assets/08040815-a1c8-4ce6-9486-104de40dd5d4
+
+
+### Test Suits: 
 
 | User Type | Area | Flow Name | Testing Instructions |
 | -- | -- | -- | -- |
