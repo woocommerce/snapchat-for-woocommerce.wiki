@@ -546,6 +546,19 @@ A new menu item labelled **“Snapchat”** appears under **WooCommerce > Market
 
 * No scheduled action with the `snapchat_for_woocommerce_send_conversion_event` hook should exist for the order.
 
+---
+
+
+### Verify Snapchat Pixel Tracking Events on WooCommerce Store
+
+Step No. | Test Steps | Expected Result
+-- | -- | --
+1 | Open the store homepage. | Snap Pixel Helper should show PAGE_VIEW event fired.
+2 | Navigate to any Single Product Page. | Snap Pixel Helper should show VIEW_CONTENT event fired with parameters:• price (Product price)• currency (Currency code)• item_ids (Product ID/identifier)
+3 | Click Add to Cart for the product. | Snap Pixel Helper should show ADD_CART event fired with parameters:• item_ids• number_items• price• client_dedup_id
+4 | Proceed to checkout and place an order successfully. | Snap Pixel Helper should show PURCHASE event fired with parameters:• price (Total order amount)• currency• transaction_id (Unique order ID)• item_ids (List of purchased product IDs)• item_category (Category of purchased items)• number_items (Quantity purchased)
+
+
 
 
 
